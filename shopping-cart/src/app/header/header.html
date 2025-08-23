@@ -1,5 +1,16 @@
 <nav class="header-container">
-    <div class="left-navigations"></div>
-    <div class="company-logo"></div>
-    <div class="user-details"></div>
+    <div class="left-navigations">
+        <div class="left-navigation-items" 
+            *ngFor="let item of leftHeaderItems">
+            {{item}}
+        </div>
+    </div>
+    <div class="company-logo"> Shooping Cart</div>
+    <div class="user-details">
+        <div class="search-bar">
+            <input type="text" placeholder="Search">
+        </div>
+        <div class="user-details"></div>
+        <div class="cart-details"></div>
+    </div>
 </nav>
